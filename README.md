@@ -2,7 +2,7 @@
 
 An end-to-end data analysis project simulating, cleaning, and visualizing smart meter electricity consumption, billing revenue, and grid reliability across major Saudi operational regions (Central, Western, Eastern, and Southern).
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](Screenshot%202026-12-13%20055809.png)
 
 ## Tech Stack & Tools
 * **Python (Pandas, NumPy):** Synthetic smart meter data generation incorporating Saudi seasonal summer peaks, outlier detection (>15,000 kWh meter faults), and sector-based median imputation.
